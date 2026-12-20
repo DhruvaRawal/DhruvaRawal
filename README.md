@@ -1,13 +1,45 @@
 <h1 align="center">Hi, I'm Dhruva Rawal</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dhruvarawal&label=Profile%20views&color=0e75b6&style=flat" alt="dhruvarawal" /> </p>
 
-- 📫 How to reach me: **rawaldhruva2004@gmail.com**
-
-
-<p align="left">
+<p align="center">
+  I make games, VR apps and Unreal Engine tools, and model 3D props in Blender.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhruva-rawal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://mr_id.artstation.com"><img src="https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white" alt="ArtStation" /></a>
+  <a href="https://www.fab.com/sellers/ID"><img src="https://img.shields.io/badge/Fab-333333?style=for-the-badge" alt="Fab" /></a>
+  <a href="mailto:rawaldhruva2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvarawal&show_icons=true&locale=en&layout=compact" alt="dhruvarawal" /></p>
+### Recent work
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**RCOI: Royal Courts of India**](https://github.com/DhruvaRawal/RCOI) | Online bluffing card game for 2–5 players, with bots at three difficulty levels | TypeScript, React, Node, Socket.IO |
+| [**Kalamkari**](https://github.com/DhruvaRawal/Kalamkari-The-Puzzle-Game) | Jigsaw and auction board game for 2–4 players, online or on one device | TypeScript, Node, WebSocket |
+| [**Plugin Usage Finder**](https://github.com/DhruvaRawal/PluginUsageFinder) | Unreal editor plugin that shows which Blueprints, and which nodes, use a given plugin. [Free on Fab](https://www.fab.com/sellers/ID) | Unreal Engine, C++ |
+| [**SculpIt**](https://github.com/DhruvaRawal/SculpIt) | Draw in 3D space in VR, then export the result as an `.obj` mesh | Unity, C#, Meta XR |
+| [**Guardian**](https://github.com/DhruvaRawal/Guardian) | Virtual environment for hazard management, with monitoring and VR scenes plus fire, smoke and human detection | Unity, C#, Python, YOLO |
+| [**Zombie Shooter**](https://github.com/DhruvaRawal/Zombie-Shooter) | Wave-based shooter with a time-slow ability | Unity, C# |
+
+### 3D art
+
+I publish my models on [ArtStation](https://mr_id.artstation.com) and [Fab](https://www.fab.com/sellers/ID), including an autonomous mobile manipulator, a D12 die with Roman numerals, a fencing sword and a curved monitor.
+
+### Languages and tools
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,unreal,blender,ps,cs,cpp,c,java,python,ts,js,react,nodejs,androidstudio,arduino,mysql,linux,git&perline=9&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=unity,unreal,blender,ps,cs,cpp,c,java,python,ts,js,react,nodejs,androidstudio,arduino,mysql,linux,git&perline=9&theme=light" alt="Unity, Unreal Engine, Blender, Photoshop, C#, C++, C, Java, Python, TypeScript, JavaScript, React, Node.js, Android Studio, Arduino, MySQL, Linux, Git" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvarawal&layout=compact&hide=wolfram%20language&hide_border=true&theme=github_dark" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvarawal&layout=compact&hide=wolfram%20language&hide_border=true" alt="Most used languages" />
+  </picture>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=dhruvarawal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
