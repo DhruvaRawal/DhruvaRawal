@@ -30,7 +30,7 @@ I publish my models on [ArtStation](https://mr_id.artstation.com) and [Fab](http
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,unreal,blender,ps,cs,cpp,c,java,python,ts,js,react,nodejs,androidstudio,arduino,mysql,linux,git&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity%2Cunreal%2Cblender%2Cps%2Ccs%2Ccpp%2Cc%2Cjava%2Cpython%2Cts%2Cjs%2Creact%2Cnodejs%2Candroidstudio%2Carduino%2Cmysql%2Clinux%2Cgit&perline=9&theme=dark" />
     <img src="https://skillicons.dev/icons?i=unity,unreal,blender,ps,cs,cpp,c,java,python,ts,js,react,nodejs,androidstudio,arduino,mysql,linux,git&perline=9&theme=light" alt="Unity, Unreal Engine, Blender, Photoshop, C#, C++, C, Java, Python, TypeScript, JavaScript, React, Node.js, Android Studio, Arduino, MySQL, Linux, Git" />
   </picture>
 </p>
